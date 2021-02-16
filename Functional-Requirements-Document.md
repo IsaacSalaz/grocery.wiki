@@ -29,4 +29,5 @@
 |25|User should be able to search for products via key word or name| High| none|
 |26|User should be able to select preferred language| medium | none|
 |27|User should be able to message delivery driver| High | drivers may need more specific instructions for delivery| 
+|28| User should be able to view shopping cart| High| none|
 
