@@ -25,7 +25,7 @@
 |21|User should be able view order receipt after checkout| High| none|
 |22|User should be able to view past order details| medium | none|
 |23|User should be able to submit a feedback| medium| none|
-|24|User should be able to contact an Store for support| High| none |
+|24|User should be able to contact a Store for support| High| none |
 |25|User should be able to search for products via key word or name| High| none|
 |26|User should be able to select preferred language| medium | none|
 |27|User should be able to message delivery driver| High | drivers may need more specific instructions for delivery| 
