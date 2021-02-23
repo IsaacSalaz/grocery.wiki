@@ -1,0 +1,1 @@
+[Original Use-Case Diagram](https://github.com/IsaacSalaz/grocery/wiki/Original-Use-Case-Diagram)
