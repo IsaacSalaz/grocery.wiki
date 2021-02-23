@@ -2,7 +2,7 @@
 
 [Functional Requirements Document](https://github.com/IsaacSalaz/grocery/wiki/Functional-Requirements-Document)
 
-[Use-Case Diagram](https://github.com/IsaacSalaz/grocery/wiki/Use-Case-Diagram)
+[Original Use-Case Diagram](https://github.com/IsaacSalaz/grocery/wiki/Use-Case-Diagram)
 
 [Non-Functional Requirements Document](https://github.com/IsaacSalaz/grocery/wiki/Non-Functional-Requirements-Document)
 
