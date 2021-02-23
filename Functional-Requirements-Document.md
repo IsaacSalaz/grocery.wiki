@@ -33,4 +33,5 @@
 |29| User should be able to become a member| medium| include for #1|
 |30|User should be able to select pickup| High| extend for #31| 
 |31|User should be able to shop for groceries| High| none| 
+|32| User should be able to verify their membership status| high | none|
 
