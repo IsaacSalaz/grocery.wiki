@@ -4,5 +4,7 @@
 
 [Original Use-Case Diagram](https://github.com/IsaacSalaz/grocery/wiki/Use-Case-Diagram)
 
+[Improved Use-Case Diagram](https://github.com/IsaacSalaz/grocery/wiki/Improved-Use-Case-Diagram)
+
 [Non-Functional Requirements Document](https://github.com/IsaacSalaz/grocery/wiki/Non-Functional-Requirements-Document)
 
