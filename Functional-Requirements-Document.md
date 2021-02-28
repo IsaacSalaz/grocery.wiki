@@ -35,4 +35,5 @@
 |31| User should be able to shop for groceries| High| none| 
 |32| User should be able to verify their membership status| high | none|
 |33| User should be able to logout of their account| high| none|
+|34| User should be able to select pickup time| high| include for #15|
 
