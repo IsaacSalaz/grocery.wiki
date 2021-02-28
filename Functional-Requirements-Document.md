@@ -31,7 +31,8 @@
 |27|User should be able to message delivery driver| High | drivers may need more specific instructions for delivery| 
 |28| User should be able to view shopping cart| High| none|
 |29| User should be able to become a member| medium| include for #1|
-|30|User should be able to select pickup| High| extend for #31| 
-|31|User should be able to shop for groceries| High| none| 
+|30| User should be able to select pickup| High| extend for #31| 
+|31| User should be able to shop for groceries| High| none| 
 |32| User should be able to verify their membership status| high | none|
+|33| User should be able to logout of their account| high| none|
 
