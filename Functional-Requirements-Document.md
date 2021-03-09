@@ -36,4 +36,6 @@
 |32| User should be able to verify their membership status| high | none|
 |33| User should be able to logout of their account| high| none|
 |34| User should be able to select pickup time| high| include for #15|
+|35| User should be able to continue shopping after adding an item to the cart| high| extends #31|
+|35| User should be able go to checkout after adding an item to the cart| high| extends #31|
 
